@@ -18,23 +18,18 @@
 #
 [[main]]
   name = "Guides"
-  url = "/guides/"
+  url = "https://doc.pts-project.org/docs/tutorials"
   weight = 5
 
 [[main]]
   name = "Cookbooks"
-  url = "/cookbooks/"
+  url = "https://doc.pts-project.org/docs/how-to"
   weight = 6
 
 [[main]]
   name = "Docs"
-  url = "/docs/prologue/introduction/"
+  url = "https://doc.pts-project.org/"
   weight = 10
-
-[[main]]
-  name = "Download"
-  url = "/download"
-  weight = 15
 
 [[main]]
   name = "Articles"

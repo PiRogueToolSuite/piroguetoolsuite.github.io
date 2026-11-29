@@ -1,0 +1,576 @@
+{
+  "metadata": {
+    "report_date": "2026-11",
+    "publication_date": "2026-11-29"
+  },
+  "announcements": "",
+  "user_stories": [
+    {
+      "number": 44,
+      "title": "USX1 - Colander quick deploy",
+      "body": "Deploying a full Colander instance currently requires a public-facing IP address and a level of infrastructure expertise that places it out of reach for many potential users. To address this, we will develop a lightweight, self-contained quick-run deployment script allowing practitioners to spin up a local Colander instance with minimal configuration. Our main goal is to make it easier to discover, try, test, contribute and deploy the PTS stack (Colander, Threatr, ...). To achieve this we will rework how those tools are deployed and packaged so that users will have the smallest learning curve possible. We will be as less specific as possible so that users feel comfortable and can focus on the tools rather than how to get things done. We will also offer to users an easy way to deploy the whole stack or only one of the PTS tools (so a user will be able to deploy a Threatr instance without Colander if they wish, as an example). We expect that more people will be able to discover those tools, trying more easily by themselves, and we want to drastically lower the barrier to entry.",
+      "state": "open",
+      "has_reports": false,
+      "has_tasks": false,
+      "url": "https://github.com/PiRogueToolSuite/project-management/issues/44",
+      "tasks": []
+    },
+    {
+      "number": 2,
+      "title": "US1 - PiRogue VPN",
+      "body": "**Description:** The PiRogue VPN project aims to facilitate the operational effectiveness of organizations in assisting individuals at risk. By deploying PiRogue as [an emergency VPN](https://www.civilsphereproject.org/emergency-vpn) server, people at risk can easily connect their device and security analysts can analyze the network traffic of the device. Alerts and DPI data will be sent to Colander for further analysis, and the management of both virtual and physical PiRogues will be centralized through Colander. This activity mainly consists in integrating [Wireguard](https://www.wireguard.com/). This feature will allow users at risk who do not have a physical PiRogue to get their phone\u2019s network traffic analyzed by any organization running a PiRogue VPN service. The end-user simply has to install the Wireguard app on their device and flash the QR-code provided by the organization running the service.\n\n**Tasks:** \n- [x] PiRogueToolSuite/project-management#3 \n- [x] PiRogueToolSuite/project-management#4 \n- [x] PiRogueToolSuite/project-management#5\n- [x] PiRogueToolSuite/project-management#6",
+      "state": "closed",
+      "has_reports": false,
+      "has_tasks": true,
+      "url": "https://github.com/PiRogueToolSuite/project-management/issues/2",
+      "tasks": [
+        {
+          "number": 3,
+          "title": "Display PiRogue alerts and DPI",
+          "body": "Users can aggregate and browse the alerts and the DPI from their fleet of PiRogues directly in Colander",
+          "state": "closed",
+          "has_reports": false,
+          "url": "https://github.com/PiRogueToolSuite/project-management/issues/3"
+        },
+        {
+          "number": 4,
+          "title": "Manage a fleet of virtual and physical PiRogues",
+          "body": "Users can manage their fleet of virtual and physical PiRogues",
+          "state": "closed",
+          "has_reports": false,
+          "url": "https://github.com/PiRogueToolSuite/project-management/issues/4"
+        },
+        {
+          "number": 5,
+          "title": "Deploy a virtual PiRogue as a VPN server",
+          "body": "Administrators can easily deploy virtual PiRogues people at risk can connect to for security assessment.\r\n\r\nWill be moved to a dedicated repository later.",
+          "state": "closed",
+          "has_reports": false,
+          "url": "https://github.com/PiRogueToolSuite/project-management/issues/5"
+        },
+        {
+          "number": 6,
+          "title": "Send alerts and DPI findings to Colander",
+          "body": "PiRogue automatically sends alerts and DPI to Colander",
+          "state": "closed",
+          "has_reports": false,
+          "url": "https://github.com/PiRogueToolSuite/project-management/issues/6"
+        }
+      ]
+    },
+    {
+      "number": 45,
+      "title": "USX2 - Documentation restructure",
+      "body": "The current PTS documentation, while technically accurate, is oriented toward expert users and assumes familiarity with underlying concepts. Over the extension period, we will restructure the documentation from the ground up, organizing it around concrete use cases and practitioner workflows rather than technical components. Each major use case will receive a dedicated, plain-language guide accessible to non-technical folks for civil society organizations and practitioners. This work builds on findings from the most recent The Engine Room report and reflects feedback consistently raised by community members.\n",
+      "state": "open",
+      "has_reports": true,
+      "has_tasks": false,
+      "url": "https://github.com/PiRogueToolSuite/project-management/issues/45",
+      "tasks": []
+    },
+    {
+      "number": 7,
+      "title": "US2 - Better knowledge management",
+      "body": "**Description:** A significant improvement involves refining knowledge organization and representation within Colander. This includes establishing a hierarchical structure for cases, where parent cases inherit from child cases, enhancing the management of extensive investigations. Furthermore, Colander will support the creation of multiple graphs within a single case, allowing for diverse projections of a subset of the case knowledge graph. The inclusion of thumbnails on graph nodes will simplify the investigation by involving pictures.\n\n**Tasks:**\n\n- [x] PiRogueToolSuite/project-management#8 \n- [x] PiRogueToolSuite/project-management#9\n- [x] PiRogueToolSuite/project-management#10\n- [x] PiRogueToolSuite/project-management#11 \n- [x] PiRogueToolSuite/project-management#12 ",
+      "state": "closed",
+      "has_reports": false,
+      "has_tasks": true,
+      "url": "https://github.com/PiRogueToolSuite/project-management/issues/7",
+      "tasks": [
+        {
+          "number": 8,
+          "title": "Create a hierarchy of cases",
+          "body": "Users can effectively organize knowledge when investigating large cases by creating a hierarchy of sub-cases.",
+          "state": "closed",
+          "has_reports": false,
+          "url": "https://github.com/PiRogueToolSuite/project-management/issues/8"
+        },
+        {
+          "number": 9,
+          "title": "Create multiple graphs",
+          "body": "Users can create multiple graphs representing different aspects or projections of the knowledge",
+          "state": "closed",
+          "has_reports": false,
+          "url": "https://github.com/PiRogueToolSuite/project-management/issues/9"
+        },
+        {
+          "number": 10,
+          "title": "Add thumbnails on graph nodes",
+          "body": "Users can add a thumbnail on graph nodes, helping to make sense of certain data",
+          "state": "closed",
+          "has_reports": false,
+          "url": "https://github.com/PiRogueToolSuite/project-management/issues/10"
+        },
+        {
+          "number": 11,
+          "title": "Batch import of knowledge",
+          "body": "Users can import multiple entities into a given case by uploading a CSV file",
+          "state": "closed",
+          "has_reports": false,
+          "url": "https://github.com/PiRogueToolSuite/project-management/issues/11"
+        },
+        {
+          "number": 12,
+          "title": "Feature request: bulk add of observables",
+          "body": "It would be great",
+          "state": "closed",
+          "has_reports": false,
+          "url": "https://github.com/PiRogueToolSuite/project-management/issues/12"
+        }
+      ]
+    },
+    {
+      "number": 46,
+      "title": "USX3 - Workshops preparation",
+      "body": "We will develop a complete, ready-to-deliver workshop curriculum covering PiRogue, Colander, and dynamic Android application analysis using Octopus. This includes slide preparation and supporting materials for each module, as well as a hands-on practical cases built around PiRogue and a Colander environment. The goal is to produce a reusable, facilitator-ready package that enables both in-person and remote training delivery for human rights organizations and digital security trainers.",
+      "state": "open",
+      "has_reports": true,
+      "has_tasks": false,
+      "url": "https://github.com/PiRogueToolSuite/project-management/issues/46",
+      "tasks": []
+    },
+    {
+      "number": 16,
+      "title": "US3 - Interoperability",
+      "body": "**Description:** The project seeks to enhance interoperability by enabling the import and export of knowledge in industry-standard format. This includes batch importing of knowledge, data interchange in MISP format, and the support for user-defined templates to generate custom knowledge feeds. PTS users must have the freedom to move their data and findings from and to other tools such as [OpenCTI](https://docs.opencti.io/latest/) or [MISP](https://www.misp-project.org/).\n\n**Tasks:**\n\n- [x] PiRogueToolSuite/project-management#19 \n- [x] PiRogueToolSuite/project-management#18 \n- [x] PiRogueToolSuite/project-management#17\n- [x] PiRogueToolSuite/project-management#41",
+      "state": "closed",
+      "has_reports": false,
+      "has_tasks": true,
+      "url": "https://github.com/PiRogueToolSuite/project-management/issues/16",
+      "tasks": [
+        {
+          "number": 19,
+          "title": "Import and export cases",
+          "body": "Users can import and export a ZIP archive containing an entire case (artifacts, documentation, entities, etc.)",
+          "state": "closed",
+          "has_reports": false,
+          "url": "https://github.com/PiRogueToolSuite/project-management/issues/19"
+        },
+        {
+          "number": 18,
+          "title": "Import and export knowledge from/to MISP format",
+          "body": "Users can import and export data from and to MISP format (supported by most CTI platforms)",
+          "state": "closed",
+          "has_reports": false,
+          "url": "https://github.com/PiRogueToolSuite/project-management/issues/18"
+        },
+        {
+          "number": 17,
+          "title": "Support user-defined templates to generate custom feeds",
+          "body": "Users can create custom export feeds (knowledge, detection rules, ...) of any format by defining a template",
+          "state": "closed",
+          "has_reports": false,
+          "url": "https://github.com/PiRogueToolSuite/project-management/issues/17"
+        },
+        {
+          "number": 41,
+          "title": "Use HAR to store the decrypted network traffic",
+          "body": "Colander stores the decrypted network traffic in HAR format.",
+          "state": "closed",
+          "has_reports": false,
+          "url": "https://github.com/PiRogueToolSuite/project-management/issues/41"
+        }
+      ]
+    },
+    {
+      "number": 22,
+      "title": "US4 - Evidence collection",
+      "body": "**Description:** Efforts will be directed towards the extraction and preservation of artifacts and evidence, particularly those extracted from online content and mobile devices. The system will automatically archive and index various forms of online content such as photos, videos, social media posts, and web pages. Additionally, the capability of saving a watermarked capture or recording of the victim\u2019s phone screen will be added to the PiRogue. In the context of forensic analysis, it is crucial to not only collect potential evidence of a compromise but also collect its  context, such as the attack vector. As an example, retrieving and storing tweets was key in the [Citizen Lab investigation on Predator](https://citizenlab.ca/2023/10/predator-spyware-targets-us-eu-lawmakers-journalists/), retrieving and storing WhatsApp messages in the [Citizen Lab investigation on Tibetan groups being targeted](https://citizenlab.ca/2019/09/poison-carp-tibetan-groups-targeted-with-1-click-mobile-exploits/).\r\n\r\n**Tasks:**\r\n\r\n- [ ] PiRogueToolSuite/project-management#20 \r\n- [ ] PiRogueToolSuite/project-management#21",
+      "state": "closed",
+      "has_reports": false,
+      "has_tasks": true,
+      "url": "https://github.com/PiRogueToolSuite/project-management/issues/22",
+      "tasks": [
+        {
+          "number": 20,
+          "title": "Archive and index online content",
+          "body": "Users can retrieve, store and keep track of online artifacts/evidence such as web pages, pictures, and social media posts.",
+          "state": "closed",
+          "has_reports": false,
+          "url": "https://github.com/PiRogueToolSuite/project-management/issues/20"
+        },
+        {
+          "number": 21,
+          "title": "Take a watermarked capture/recording of the phone screen",
+          "body": "Users can take a watermarked capture or recording of their phone screen.",
+          "state": "closed",
+          "has_reports": false,
+          "url": "https://github.com/PiRogueToolSuite/project-management/issues/21"
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "title": "US5 - Offline artifact analysis",
+      "body": "**Description:** To bolster security measures and guarantee a sufficient level of confidentiality, Colander will allow the offline analysis of artifacts using antivirus software and user-defined Yara rules. In the context of forensic analysis, this is crucial to be able to locally analyze extracted files (without relying on 3rd-party services) to ensure case confidentiality.\n\n**Tasks:** \n\n- [ ] PiRogueToolSuite/project-management#14 \n- [ ] PiRogueToolSuite/project-management#15\n- [ ] PiRogueToolSuite/project-management#42",
+      "state": "closed",
+      "has_reports": false,
+      "has_tasks": true,
+      "url": "https://github.com/PiRogueToolSuite/project-management/issues/13",
+      "tasks": [
+        {
+          "number": 14,
+          "title": "Offline artifact AV analysis",
+          "body": "Users can analyze their artifacts with ClamAV locally (offline analysis)",
+          "state": "closed",
+          "has_reports": false,
+          "url": "https://github.com/PiRogueToolSuite/project-management/issues/14"
+        },
+        {
+          "number": 15,
+          "title": "Offline artifact analysis with user-defined Yara rules",
+          "body": "Users can apply their own Yara rules directly on their artifacts (offline analysis)",
+          "state": "closed",
+          "has_reports": false,
+          "url": "https://github.com/PiRogueToolSuite/project-management/issues/15"
+        },
+        {
+          "number": 42,
+          "title": "Offline artifact analysis with Apache Tika",
+          "body": null,
+          "state": "closed",
+          "has_reports": false,
+          "url": "https://github.com/PiRogueToolSuite/project-management/issues/42"
+        }
+      ]
+    },
+    {
+      "number": 25,
+      "title": "US6 - Third-Party Intelligence",
+      "body": "**Description:** This project aims to enhance intelligence gathering by integrating it with well-known third-party sources. This includes an integration of _ScarletShark_ and _Shodan_ and retrieving intelligence data from them. During the analysis of forensic dumps and extracted files from a potentially compromised device, analysts collect IOCs (Indicator Of Compromise). It is crucial for analysts to easily gather threat intelligence from 3rd-parties. As an example, one identifies a potential malicious network communication with a specific domain name, the next logical step is to know what has already been documented about it.",
+      "state": "closed",
+      "has_reports": false,
+      "has_tasks": false,
+      "url": "https://github.com/PiRogueToolSuite/project-management/issues/25",
+      "tasks": []
+    },
+    {
+      "number": 27,
+      "title": "US7 - PiRogue usability",
+      "body": "**Description:** To improve the overall usability of PiRogue, a web interface will\r\nbe developed. This interface will streamline configuration and operational\r\ntasks, making it more accessible for new users. The goal of this feature is to\r\nallow the users to use a graphical interface instead of command lines to\r\noperate their PiRogue.\r\n\r\n**Tasks:**\r\n\r\n- [ ] PiRogueToolSuite/project-management#26 ",
+      "state": "closed",
+      "has_reports": false,
+      "has_tasks": true,
+      "url": "https://github.com/PiRogueToolSuite/project-management/issues/27",
+      "tasks": [
+        {
+          "number": 26,
+          "title": "Web interface to configure and operate the PiRogue",
+          "body": "Users can configure and operate their PiRogue directly from their web browser.\r\n\r\nWill be moved to a dedicated repository later.",
+          "state": "closed",
+          "has_reports": false,
+          "url": "https://github.com/PiRogueToolSuite/project-management/issues/26"
+        }
+      ]
+    },
+    {
+      "number": 34,
+      "title": "US8 - Colander deployment and administration",
+      "body": "**Description:** In an effort to ease the deployment and administration of Colander servers, functionalities such as importing and exporting entire cases, one-click deployment, and backup and restore tooling and procedures will be implemented, to enhance the overall manageability of the system. We would like to make it easier for end-users to deploy Colander since the [deployment procedure described on GitHub](https://github.com/PiRogueToolSuite/colander?tab=readme-ov-file#production-environment) can be tricky to follow if one does not have the technical expertise to do so.\r\n\r\n**Tasks:** \r\n\r\n- [ ] PiRogueToolSuite/project-management#32 \r\n- [ ] PiRogueToolSuite/project-management#33 ",
+      "state": "closed",
+      "has_reports": false,
+      "has_tasks": true,
+      "url": "https://github.com/PiRogueToolSuite/project-management/issues/34",
+      "tasks": [
+        {
+          "number": 32,
+          "title": "Easy deployment",
+          "body": "Administrators can easily deploy their own Colander server",
+          "state": "closed",
+          "has_reports": false,
+          "url": "https://github.com/PiRogueToolSuite/project-management/issues/32"
+        },
+        {
+          "number": 33,
+          "title": "Backup and restore tools",
+          "body": "Administrators can easily backup and restore their Colander server",
+          "state": "closed",
+          "has_reports": false,
+          "url": "https://github.com/PiRogueToolSuite/project-management/issues/33"
+        }
+      ]
+    },
+    {
+      "number": 35,
+      "title": "US9 - PiRogue virtualization",
+      "body": "**Description:** We want to provide end users with OS images and installation procedure allowing them to deploy PiRogue in a virtual environment (VM, cloud...). One of the direct implication is supporting a vast variety of configuration such as:\r\n* Eth - Eth\r\n* Wi-Fi - Eth\r\n* VPN - Eth\r\n* Wi-Fi - USB tethering\r\n\r\n**Tasks:**\r\n\r\n- [x] PiRogueToolSuite/project-management#40\r\n- [x] PiRogueToolSuite/project-management#28 \r\n- [x] PiRogueToolSuite/project-management#29 \r\n- [x] PiRogueToolSuite/project-management#30 \r\n- [x] PiRogueToolSuite/project-management#31",
+      "state": "closed",
+      "has_reports": false,
+      "has_tasks": true,
+      "url": "https://github.com/PiRogueToolSuite/project-management/issues/35",
+      "tasks": [
+        {
+          "number": 40,
+          "title": "ViRogue - Design and architecture",
+          "body": "Ensure that the design of the virtual PiRogue emphasizes flexibility and extensibility.",
+          "state": "closed",
+          "has_reports": false,
+          "url": "https://github.com/PiRogueToolSuite/project-management/issues/40"
+        },
+        {
+          "number": 28,
+          "title": "ViRogue - Debian packaging",
+          "body": "This activity involves:\r\n\r\n- the implementation of the generic routing mechanism \r\n- the integration of Wireguard\r\n- the packaging for Debian\r\n",
+          "state": "closed",
+          "has_reports": false,
+          "url": "https://github.com/PiRogueToolSuite/project-management/issues/28"
+        },
+        {
+          "number": 29,
+          "title": "ViRogue - Local and remote administration",
+          "body": "This activity involves:\r\n\r\n- the implementation of the remote control mechanism\r\n- the security hardening of the exposed services (dashboard\u2026)\r\n",
+          "state": "closed",
+          "has_reports": false,
+          "url": "https://github.com/PiRogueToolSuite/project-management/issues/29"
+        },
+        {
+          "number": 30,
+          "title": "ViRogue - Tests",
+          "body": "This activity involves testing the delivered Debian packages and the remote control mechanism: \r\n\r\n- on at least one cloud providers\r\n- on VirtualBox\r\n- on mini-PC\r\n",
+          "state": "closed",
+          "has_reports": false,
+          "url": "https://github.com/PiRogueToolSuite/project-management/issues/30"
+        },
+        {
+          "number": 31,
+          "title": "ViRogue - Documentation",
+          "body": "This activity involves:\r\n\r\n- writing the documentation (concept, deployment, administration) corresponding to the different released features\r\n",
+          "state": "closed",
+          "has_reports": false,
+          "url": "https://github.com/PiRogueToolSuite/project-management/issues/31"
+        }
+      ]
+    },
+    {
+      "number": 52,
+      "title": "US10 - Censorship resilience",
+      "body": "**Description**: This work package addresses a structural gap in the current deployment model. The communities with the greatest need for mobile security tooling are often located in jurisdictions where governments actively filter or disrupt internet access. This workstream implements access mechanisms designed for those environments, with a specific focus on the Eurasia region, so that network-level interference does not become a barrier to PTS adoption or operational use by at-risk groups.",
+      "state": "open",
+      "has_reports": false,
+      "has_tasks": true,
+      "url": "https://github.com/PiRogueToolSuite/project-management/issues/52",
+      "tasks": [
+        {
+          "number": 53,
+          "title": "D2-1 establish redundant distribution mirrors",
+          "body": "**Description**: GitHub as PTS's sole distribution channel is a single point of failure: it can be blocked, rate-limited, or hit by platform actions outside our control. This work package establishes redundant channels so PTS stays installable even if GitHub becomes unavailable.\n\n**Approach**: \n* Set up a secondary APT-compatible package repository (PPA), hosted independently of GitHub, and integrate it into the existing build pipeline so it receives every release automatically.\n* Mirror all active PTS Git repositories to Codeberg, or alternatively to a self-hosted Forgejo/Gitea instance, with automated synchronization triggered on every push to the primary repository.\n* Set up a secondary container registry (e.g., Quay.io or a self-hosted registry) and integrate it into the CI/CD pipeline so every released image is automatically pushed to both registries.",
+          "state": "open",
+          "has_reports": false,
+          "url": "https://github.com/PiRogueToolSuite/project-management/issues/53"
+        },
+        {
+          "number": 54,
+          "title": "D2-2 PTS services are accessible over Tor",
+          "body": "**Description**: Colander and Threatr typically run on the open internet, exposing availability and users' connections to censorship, precisely the threat model PTS investigates. \n\n**Approach**: Deploy Colander and Threatr as Tor hidden services, so both can be reached directly via .onion addresses. In deployments where Colander connects to a separately-hosted Threatr instance, route that Colander-to-Threatr connection over Tor as well, so no part of the data path depends on the clearnet.",
+          "state": "open",
+          "has_reports": false,
+          "url": "https://github.com/PiRogueToolSuite/project-management/issues/54"
+        },
+        {
+          "number": 55,
+          "title": "D2-3 censorship resilient deployment",
+          "body": "**Description**: This work package removes dependencies on unrestricted internet access so that installing, updating, and running PTS remains possible even when a user's network is actively censored.\n\n**Approach**: \n* Package the Grafana plugins required by PiRogue into a Debian package, so they are installed directly from PTS's own package repository rather than fetched from Grafana's external plugin registry at install time.\n* Develop an APT transport method that can fall back to established censorship-circumvention tools, such as Outline, Algo, or Xray.\n* Route all internal Colander platform network traffic over a WireGuard VPN, so internal communications are encrypted end-to-end and encapsulated in traffic that is harder to fingerprint or selectively block.",
+          "state": "open",
+          "has_reports": false,
+          "url": "https://github.com/PiRogueToolSuite/project-management/issues/55"
+        }
+      ]
+    },
+    {
+      "number": 56,
+      "title": "US11 - Security hardening",
+      "body": "**Description**: This workstream will implement security controls to align with security governance standards, establishing a defensible security posture appropriate for a platform handling sensitive data from civil society partners.",
+      "state": "open",
+      "has_reports": false,
+      "has_tasks": true,
+      "url": "https://github.com/PiRogueToolSuite/project-management/issues/56",
+      "tasks": [
+        {
+          "number": 57,
+          "title": "D3-1 stack monitoring",
+          "body": "**Description**: PTS handles sensitive case data, yet Colander currently lacks the logging and audit trails needed to detect compromise. This work package builds an observability stack around it.\n\n**Approach**: Instrument Colander with a modern observability stack: Sentry for application error tracking, VictoriaMetrics and Grafana Alloy for metrics collection using the OpenMetrics data format, and Loki for centralized log aggregation, with Grafana as the shared visualization and alerting layer across all three.",
+          "state": "open",
+          "has_reports": false,
+          "url": "https://github.com/PiRogueToolSuite/project-management/issues/57"
+        },
+        {
+          "number": 58,
+          "title": "D3-2 vulnerability scanning",
+          "body": "**Description**: PTS's third-party dependencies are not currently checked against vulnerability databases, and a dependency can become vulnerable the day after it's added. This work package puts continuous vulnerability detection into the build pipeline.\n\n**Approach**: Integrate an automated dependency-scanning tool (e.g. Dependabot, Trivy, or OSV-Scanner) into the CI/CD pipeline so every commit and pull request is checked against known vulnerability databases, with alerts routed to maintainers and, where feasible, automated patch pull requests for flagged dependencies.",
+          "state": "open",
+          "has_reports": false,
+          "url": "https://github.com/PiRogueToolSuite/project-management/issues/58"
+        },
+        {
+          "number": 59,
+          "title": "D3-3 user authentication & authorization",
+          "body": "**Description**: Colander's access control was built for single-organization deployments, not multi-organization use: authentication uses manual Django accounts, and object-level permissions are inconsistent across data types. This work package rebuilds it on modern, auditable foundations.\n\n**Approach**: \n* Extend Colander's authentication to support signing in via external identity providers (e.g. Google, GitHub, Keycloak) using Django Allauth.\n* Reimplement object-level authorization using Django Guardian or a comparable framework, applying a single, consistent permission model across all Colander object types.\n* Implement automatic detection of repeated failed authentication attempts from the same source, with configurable thresholds that trigger temporary throttling or lockout of the offending source.",
+          "state": "open",
+          "has_reports": false,
+          "url": "https://github.com/PiRogueToolSuite/project-management/issues/59"
+        },
+        {
+          "number": 60,
+          "title": "D3-4 secrets management",
+          "body": "**Description**: Storing Colander secrets improperly creates a single point of failure, anyone with server read access gains the keys to impersonate the platform or undermine evidence integrity. This work package moves secrets management into hardened infrastructure.\n\n**Approach**: Deploy a PKCS#11-compliant secrets management service (e.g. HashiCorp Vault, or a hardware/software security module exposing a PKCS#11 interface) to generate, store, and serve Colander's cryptographic secrets, so that signing and other sensitive operations are performed through the service rather than by exposing raw key material to the application.",
+          "state": "open",
+          "has_reports": false,
+          "url": "https://github.com/PiRogueToolSuite/project-management/issues/60"
+        }
+      ]
+    },
+    {
+      "number": 61,
+      "title": "US12 - System engineering and administration",
+      "body": "**Description**: The continuous infrastructure management keeps production systems stable and available through routine operational tasks, monitoring, and environment integrity checks, improving service reliability for hosted users and enhancing deployment packages for organizations that self-host their PTS stack.",
+      "state": "open",
+      "has_reports": true,
+      "has_tasks": true,
+      "url": "https://github.com/PiRogueToolSuite/project-management/issues/61",
+      "tasks": [
+        {
+          "number": 62,
+          "title": "D4-1 recurring system administration activities",
+          "body": "**Description**: This task includes the following activities:\n* the maintenance of our infrastructure hosting Colander servers\n* the update deployment playbooks and system administration documentation",
+          "state": "open",
+          "has_reports": true,
+          "url": "https://github.com/PiRogueToolSuite/project-management/issues/62"
+        },
+        {
+          "number": 63,
+          "title": "D4-2 Kubernetes deployment support",
+          "body": "**Description**: Many organizations adopting Colander standardize on Kubernetes, which its current deployment model doesn't support. This work package removes that barrier.\n\n**Approach**: Package Colander and its dependent services (database, task queue, storage, etc.) as Kubernetes-native resources, Helm chart or equivalent manifests, covering configuration, secrets, persistent storage, scaling, and health checks needed for a production-grade deployment.",
+          "state": "open",
+          "has_reports": false,
+          "url": "https://github.com/PiRogueToolSuite/project-management/issues/63"
+        },
+        {
+          "number": 64,
+          "title": "D4-3 PiRogue isolation",
+          "body": "**Description**: The PiRogue VPN currently runs monolithically on its host, so any compromise or crash can affect the entire service. Containerization limits the blast radius and improves portability.\n\n**Approach**: Package the PiRogue VPN as one or more OCI-compatible containers (e.g. using Podman or Docker), isolating it from the host system and other services while preserving the network access it needs to function as a VPN.",
+          "state": "open",
+          "has_reports": false,
+          "url": "https://github.com/PiRogueToolSuite/project-management/issues/64"
+        }
+      ]
+    },
+    {
+      "number": 65,
+      "title": "US13 - Interoperability",
+      "body": "**Description**: Compatibility with formats like STIX 2 and MISP is maintained as a commitment, ensuring that intelligence produced and consumed through PTS remains compatible with the ecosystem of tools and workflows used by organizations. Preserving interoperability reduces friction for adoption and makes the collective capacity for threat sharing stronger.",
+      "state": "open",
+      "has_reports": false,
+      "has_tasks": true,
+      "url": "https://github.com/PiRogueToolSuite/project-management/issues/65",
+      "tasks": [
+        {
+          "number": 66,
+          "title": "D5-1 interoperability with external services",
+          "body": "**Description**: Most PTS users already run ticketing systems and threat intelligence platforms. This work package extends PTS's ability to push data outward and keeps threat intelligence connectors current.\n\n**Approach**: \n* Implement configurable inbound webhook support in Colander, allowing operators to define event triggers (e.g. new case, new artifact, status change) and the external endpoints that should be notified, with payloads structured to integrate cleanly with common ticketing platforms.\n* Review and update Threatr's existing connectors against the current APIs of the services they integrate with, bringing each connector back in line with present-day endpoints, authentication methods, and response formats.",
+          "state": "open",
+          "has_reports": false,
+          "url": "https://github.com/PiRogueToolSuite/project-management/issues/66"
+        },
+        {
+          "number": 67,
+          "title": "D5-2 data portability",
+          "body": "**Description**: Investigators need to share findings between tools and partners. This work package keeps PTS's support for the two dominant open standards conformant.\n\n**Approach**: Establish a validation process (including automated test fixtures covering representative case data) to verify that STIX 2 and MISP import/export in PTS remain conformant with the current versions of both standards, and correct any discrepancies found.",
+          "state": "open",
+          "has_reports": false,
+          "url": "https://github.com/PiRogueToolSuite/project-management/issues/67"
+        }
+      ]
+    },
+    {
+      "number": 36,
+      "title": "US100 - Documentation",
+      "body": "**Description:** Documenting the project is key in its usability. We are continuously documenting the different tools and features we develop and build new learning materials to facilitate skills development.",
+      "state": "open",
+      "has_reports": true,
+      "has_tasks": false,
+      "url": "https://github.com/PiRogueToolSuite/project-management/issues/36",
+      "tasks": []
+    },
+    {
+      "number": 37,
+      "title": "US101 - Software maintenance",
+      "body": "**Description**: Outdated dependencies carry unpatched vulnerabilities; unmaintained images eventually stop working. This work package encompasses support of core PTS components through timely updates, bug resolution, and dependency management, with particular emphasis on security updates.",
+      "state": "open",
+      "has_reports": true,
+      "has_tasks": true,
+      "url": "https://github.com/PiRogueToolSuite/project-management/issues/37",
+      "tasks": [
+        {
+          "number": 47,
+          "title": "D1-1 maintenance",
+          "body": "**Description**: This task includes the following activities:\n* the reduction of the technical debt\n* the update of the Debian packages\n* the update the Debian OS image",
+          "state": "open",
+          "has_reports": true,
+          "url": "https://github.com/PiRogueToolSuite/project-management/issues/47"
+        },
+        {
+          "number": 48,
+          "title": "D1-2 support Debian 13",
+          "body": "**Description**: Rebase PiRogue OS onto Debian 13 (Trixie), updating package dependencies, configuration, and build processes as needed to ensure full compatibility, and validate the resulting image across supported PiRogue hardware.",
+          "state": "open",
+          "has_reports": true,
+          "url": "https://github.com/PiRogueToolSuite/project-management/issues/48"
+        },
+        {
+          "number": 49,
+          "title": "D1-3 support Debian 14",
+          "body": "**Description**: Rebase PiRogue OS onto Debian 14 (Forky), updating package dependencies, configuration, and build processes as needed to ensure full compatibility, and validate the resulting image across supported PiRogue hardware.",
+          "state": "open",
+          "has_reports": false,
+          "url": "https://github.com/PiRogueToolSuite/project-management/issues/49"
+        },
+        {
+          "number": 50,
+          "title": "D1-4 testing and qualification setup",
+          "body": "**Description**: PiRogue's three deployment modes (Appliance, Access Point, VPN) each require a separate build, and validating a single feature currently involves a long sequence of manual steps per mode. This work package automates that pipeline.\n\n**Approach**: Create a build toolset (e.g. Makefile-based) that orchestrates virtualization tools like QEMU to automate the full validation pipeline, compiling dependencies, packaging artifacts, provisioning the correct target-specific VM for each deployment mode, and running functional tests, replacing the current sequence of manual steps with a single, repeatable, automated workflow.",
+          "state": "open",
+          "has_reports": true,
+          "url": "https://github.com/PiRogueToolSuite/project-management/issues/50"
+        },
+        {
+          "number": 51,
+          "title": "D1-5 support Web extension Manifest v3",
+          "body": "**Description**: Browsers are phasing out Manifest V2, but Colander Companion still runs on it. This work package migrates it ahead of a browser-side deadline outside PTS's control.\n\n**Approach**: Migrate Colander Companion to Manifest V3, updating its background script model (service workers instead of persistent background pages), permissions handling, and any APIs affected by the V2-to-V3 transition, while preserving existing functionality.",
+          "state": "open",
+          "has_reports": false,
+          "url": "https://github.com/PiRogueToolSuite/project-management/issues/51"
+        }
+      ]
+    },
+    {
+      "number": 38,
+      "title": "US102 - Community and outreach",
+      "body": "**Description**: Given the success of events, webinars and demos with members of the civil society, NGOs and security researchers, we continue with our outreach plan. We organize trainings and demonstration sessions as well as creating spaces for the community to share feedback and request new features via our mailing list, GitHub issues or Discord server.\r\nWe analyze one Android app that has received the community's interest (ex COP28 app) per month. The application to be analyzed is chosen by the community. The analysis report is first privately shared with the community and one month later it is publicly released.\r\n\r\nWe organize monthly calls open to all members of the community to share project updates and get the community\u2019s feedback.\r\n",
+      "state": "open",
+      "has_reports": true,
+      "has_tasks": false,
+      "url": "https://github.com/PiRogueToolSuite/project-management/issues/38",
+      "tasks": []
+    },
+    {
+      "number": 39,
+      "title": "US103 - Governance",
+      "body": null,
+      "state": "open",
+      "has_reports": false,
+      "has_tasks": false,
+      "url": "https://github.com/PiRogueToolSuite/project-management/issues/39",
+      "tasks": []
+    },
+    {
+      "number": 43,
+      "title": "US104 - Product management",
+      "body": null,
+      "state": "open",
+      "has_reports": true,
+      "has_tasks": false,
+      "url": "https://github.com/PiRogueToolSuite/project-management/issues/43",
+      "tasks": []
+    }
+  ]
+}

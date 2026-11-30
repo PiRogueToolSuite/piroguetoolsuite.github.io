@@ -2,9 +2,9 @@
 title: Monthly report n⁰54 - 2026-11
 description: "Monthly report of the activities on the PiRogue Tool Suite project"
 lead: "PiRogue tool suite (PTS) is an open-source tool suite that provides a comprehensive mobile forensics and digital investigations platform."
-summary: "The new PTS documentation is live, the workshop materials and the Debian 13 upgrade are complete, and the final version of the PiRogue Grafana dashboard has been delivered."
-date: 2026-11-29
-lastmod: 2026-11-29
+summary: ""
+date: 2026-11-30
+lastmod: 2026-11-30
 draft: false
 weight: 50
 type: blog
@@ -31,7 +31,6 @@ PiRogue Tool Suite (PTS) provides a platform combining analysis tools, knowledge
 
 # 📢 Announcements
 * **The new PTS documentation is live** at [doc.pts-project.org](https://doc.pts-project.org). It is organized around use cases and practitioner workflows, follows the [Diátaxis](https://diataxis.fr/) framework, and includes the feedback we received from the community on the draft.
-* **PiRogue 3.0.0 now runs on Debian 13.** [New images for Raspberry Pi](https://github.com/PiRogueToolSuite/pirogue-images/releases/tag/arm64_v3.0.0) are available for the Pi 4 (official) and the Pi 5 (experimental), and the installation instructions were tested on other setups, including a VPS in VPN mode. More details in DEBAMAX's [blog post](https://debamax.com/blog/2026/11/05/pirogue-tool-suite-the-debian-13-edition/).
 * **The final version of the PiRogue Grafana dashboard** has been delivered by [Vaibhav Bhawsar](https://recombine.net/) from the [Impact & Engagement Lab](https://www.opentech.fund/labs/impact-engagement-lab/). It will be part of the next PiRogue release.
 * **The updated workshop materials** for PiRogue, Colander and Octopus are available on [GitHub](https://github.com/PiRogueToolSuite/pts-workshops).
 * **No community meeting in December**, since the last Friday of the month is Christmas Day. Our next community meeting is on Friday, January 8th, 2027 at 2pm CET, [join us on Google Meet](https://meet.google.com/arx-tpra-euz).
@@ -40,10 +39,6 @@ PiRogue Tool Suite (PTS) provides a platform combining analysis tools, knowledge
 With the new documentation, we addressed the main gap identified by The Engine Room in their UX research, the previous documentation was written for expert users and was hard to adopt for non-technical practitioners. It now offers step-by-step guides in plain language for each major use case. This month we also closed both activities of the extension, the documentation restructure and the workshops preparation.
 
 Organizations that self-host Colander now get a safer deployment by default. The quick deploy enables authentication on Elasticsearch and Redis, the backup and restore scripts take into account the findings of the security audit, and images can be pulled from other registries, including caches or locally built images.
-
-The Debian 13 upgrade keeps PiRogue on a supported base system, and the experimental Pi 5 image no longer depends on Raspberry Pi OS packages. Along the way, we reported a fix for the broken Frida build system [upstream](https://github.com/frida/frida-tools/pull/207).
-
-The new Grafana dashboard makes it easier for analysts to investigate a single device or a single network flow.
 
 Interest in PTS keeps growing outside our usual circles. A community reached out to us for a Colander and PiRogue training, and a university forensics lab contacted us about an advisory role on a forensic process adapted to civil society needs.
 
@@ -139,7 +134,7 @@ Outdated dependencies carry unpatched vulnerabilities; unmaintained images event
 
 ### Overview of the different activities
 * 🔁 D1-1 maintenance
-* 🔁 D1-2 support Debian 13
+* ✅ D1-2 support Debian 13
 * 🔁 D1-3 support Debian 14
 * 🔁 D1-4 testing and qualification setup
 * 🔁 D1-5 support Web extension Manifest v3
@@ -154,21 +149,6 @@ The security hardening campaign for **Colander**'s codebase is progressing as pl
 #### Next month
 We will continue to resolve remaining opened security issues.
 We will continue the maintenance of the tools, Debian packages we maintain and Colander ecosystem.
-
-### D1-2 support Debian 13
-#### This month
-
-The upgrade to Debian 13 basically meant preparing a new PPA with updated PiRogue packages (versioned as 3.x for clarity), fixing a few incompatibilities with the new Python version (upgraded from 3.11 to 3.13), and also taking some time to catch up with newer upstream releases of [Frida](https://frida.re/) and [NFStream](https://www.nfstream.org/). The experimental Pi 5 image was modified to no longer depend on any packages from the Raspberry OS project, and to use Debian-provided Linux packages instead.
-
-More details can be found in DEBAMAX's [PiRogue Tool Suite's Debian 13 edition](https://debamax.com/blog/2026/11/05/pirogue-tool-suite-the-debian-13-edition/) blog post.
-
-The [brand new PiRogue images for Raspberry Pi](https://github.com/PiRogueToolSuite/pirogue-images/releases/tag/arm64_v3.0.0) and installation instructions for all other setups were confirmed to result in a fully-functional PiRogue 3.0.0 environment with various setups: Pi 4 (official image), Pi 5 (experimental image), and Scaleway-hosted VPS (in the VPN operating mode).
-
-#### Next month
-Nothing as this task is now complete.
-
-#### Challenges
-Frida integration was challenging as the upstream build system has been broken for a while but we managed to deploy a fix locally (also [reporting the issue/fix upstream](https://github.com/frida/frida-tools/pull/207)). Also, since the DEBAMAX/Defensive Lab Agency sprint in April that validated the new approach for the experimental Pi 5 image, some regression actually broke Pi 5 support. Until [a full investigation](https://github.com/PiRogueToolSuite/pirogue-images/issues/9) is concluded, a temporary solution has been implemented and confimed to work transparently.
 
 ### D1-4 testing and qualification setup
 #### This month

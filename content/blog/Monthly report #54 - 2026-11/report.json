@@ -1,7 +1,7 @@
 {
   "metadata": {
     "report_date": "2026-11",
-    "publication_date": "2026-11-29"
+    "publication_date": "2026-11-30"
   },
   "announcements": "",
   "user_stories": [
@@ -512,7 +512,7 @@
           "number": 48,
           "title": "D1-2 support Debian 13",
           "body": "**Description**: Rebase PiRogue OS onto Debian 13 (Trixie), updating package dependencies, configuration, and build processes as needed to ensure full compatibility, and validate the resulting image across supported PiRogue hardware.",
-          "state": "open",
+          "state": "closed",
           "has_reports": true,
           "url": "https://github.com/PiRogueToolSuite/project-management/issues/48"
         },

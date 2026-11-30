@@ -2,7 +2,7 @@
 title: Monthly report n⁰54 - 2026-11
 description: "Monthly report of the activities on the PiRogue Tool Suite project"
 lead: "PiRogue tool suite (PTS) is an open-source tool suite that provides a comprehensive mobile forensics and digital investigations platform."
-summary: "The new PTS documentation is live, the workshop materials and the Debian 13 upgrade are complete, and the final version of the PiRogue Grafana dashboard has been delivered."
+summary: "The new PTS documentation is live, the workshop materials are complete, and the final version of the PiRogue Grafana dashboard has been delivered."
 date: 2026-11-30
 lastmod: 2026-11-30
 draft: false
